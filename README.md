@@ -31,6 +31,10 @@ This project automates the extraction, canonicalization, and summarization of dr
 ---
 
 
+### Report Link
+- Technical Report  - https://www.notion.so/AI-Powered-Drug-Pipeline-Intelligence-System-for-SEC-Filings-24f04cb168b380af8e40fb80ca307abb?source=copy_link
+---
+
 
 ## 📁 Key Components
 
